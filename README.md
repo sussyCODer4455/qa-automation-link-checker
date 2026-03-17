@@ -13,9 +13,9 @@ A simple QA automation script using Playwright (Python) to:
 
 ## Sample Output
 
-Page title: GitHub
-Load time: 1.19 seconds
-Total links found: 154
+  - Page title: GitHub
+  - Load time: 1.19 seconds
+  - Total links found: 154
 
 Checking: /login → OK
 Checking: #start-of-content → Skipped
